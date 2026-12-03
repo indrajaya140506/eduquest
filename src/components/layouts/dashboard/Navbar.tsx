@@ -30,6 +30,7 @@ export default function Navbar({ onMenuClick, sidebarOpen }: NavbarProps) {
     "/dashboard/progres": "Progres Belajar",
     "/dashboard/profil": "Profil",
     "/dashboard/tujuan-pembelajaran": "Tujuan Pembelajaran",
+    "/dashboard/uji_pemahaman": "Uji Pemahaman",
   };
 
   const pageTitle = pageTitles[pathname] || "Dashboard";
