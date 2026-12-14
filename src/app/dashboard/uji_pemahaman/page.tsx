@@ -15,45 +15,45 @@ const activities = [
   {
     id: 1,
     title: "Diagnostik",
+    tag: "TES KEMAMPUAN AWAL",
     subtitle: "Kenali Kemampuan Awal",
     description:
       "Uji pengetahuan awalmu mengenai Tata Surya sebelum memulai rangkaian pembelajaran.",
     icon: ClipboardList,
     image: "/images/uji_pemahaman/diagnostik.jpg",
-
     route: "/dashboard/diagnostik",
   },
   {
     id: 2,
     title: "Formatif",
+    tag: "EVALUASI PEMBELAJARAN",
     subtitle: "Uji Pemahamanmu",
     description:
       "Evaluasi pemahamanmu terhadap konsep yang telah dipelajari dari 8 materi Tata Surya.",
     icon: BookOpen,
     image: "/images/uji_pemahaman/formatif.jpg",
-
     route: "/dashboard/formatif",
   },
   {
     id: 3,
     title: "Game",
+    tag: "PEMBELAJARAN INTERAKTIF",
     subtitle: "bermain sambil belajar",
     description:
       "Jelajahi ruang angkasa melalui permainan interaktif dan selesaikan tantangan seru.",
     icon: Gamepad2,
     image: "/images/uji_pemahaman/game.jpg",
-
     route: "/dashboard/games",
   },
   {
     id: 4,
     title: "Sumatif",
+    tag: "EVALUASI AKHIR",
     subtitle: "Evaluasi Akhir Pembelajaran",
     description:
       "Ukur penguasaanmu terhadap keseluruhan 8 materi Tata Surya melalui evaluasi akhir.",
     icon: GraduationCap,
     image: "/images/uji_pemahaman/sumatif.jpg",
-
     route: "/dashboard/sumatif",
   },
 ];
