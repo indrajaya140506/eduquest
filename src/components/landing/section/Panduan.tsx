@@ -1,4 +1,5 @@
-import { Play } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Orbit, Sparkles, Rocket } from "lucide-react";
 import Container from "@/components/layouts/container";
 
 export default function Panduan() {
@@ -25,30 +26,84 @@ export default function Panduan() {
 
       <Container className="relative z-10">
         <div className="w-full">
-          {/* JUDUL DAN GARIS PEMISAH */}
+          {/* JUDUL DAN GARIS */}
           <div className="flex items-center gap-6">
             <h2 className="shrink-0 font-serif text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-              Panduan
+              Mengenal Tata Surya
             </h2>
 
             <div className="h-px flex-1 bg-white/15" />
           </div>
 
-          {/* PENJELASAN */}
-          <p className="mt-8 max-w-3xl text-base leading-8 text-slate-400">
-            Pelajari cara menggunakan EduQuest dan ikuti setiap tahapan
-            pembelajaran untuk menjelajahi tata surya dengan lebih mudah,
-            interaktif, dan menyenangkan.
-          </p>
+          {/* KONTEN */}
+          <div className="mt-10 grid items-center gap-12 lg:grid-cols-2 lg:gap-10">
+            {/* BAGIAN KIRI */}
+            <div className="max-w-xl">
+              <p className="text-base leading-8 text-slate-400">
+                Jelajahi keindahan tata surya dan kenali berbagai planet yang
+                mengelilingi Matahari. Pelajari karakteristik, urutan, serta
+                keunikan setiap planet melalui pengalaman pembelajaran
+                interaktif.
+              </p>
 
-          {/* VIDEO PLACEHOLDER */}
-          <div className="mt-10 flex aspect-video w-full items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03]">
-            <div className="flex flex-col items-center gap-4">
-              <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[#8ECAE6]/30 bg-[#8ECAE6]/10 text-[#8ECAE6] transition duration-300 hover:scale-110 hover:bg-[#8ECAE8]/20">
-                <Play size={28} fill="currentColor" />
+              {/* FITUR 1 */}
+              <div className="mt-9 space-y-7">
+                <div className="flex items-start gap-4">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-[#8ECAE6]/20 bg-[#8ECAE6]/10 text-[#8ECAE6]">
+                    <Orbit size={25} />
+                  </div>
+
+                  <div>
+                    <h3 className="text-base font-semibold text-white">
+                      Mengenal Planet
+                    </h3>
+                    <p className="mt-1 text-sm leading-6 text-slate-400">
+                      Pelajari karakteristik unik dari setiap planet di tata
+                      surya kita.
+                    </p>
+                  </div>
+                </div>
+
+                {/* FITUR 2 */}
+                <div className="flex items-start gap-4">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-[#8ECAE6]/20 bg-[#8ECAE6]/10 text-[#8ECAE6]">
+                    <Sparkles size={25} />
+                  </div>
+
+                  <div>
+                    <h3 className="text-base font-semibold text-white">
+                      Fakta Menarik
+                    </h3>
+                    <p className="mt-1 text-sm leading-6 text-slate-400">
+                      Temukan berbagai fakta seru dan menakjubkan tentang benda
+                      langit.
+                    </p>
+                  </div>
+                </div>
+
+                {/* FITUR 3 */}
+                <div className="flex items-start gap-4">
+                  <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-[#8ECAE6]/20 bg-[#8ECAE6]/10 text-[#8ECAE6]">
+                    <Rocket size={25} />
+                  </div>
+
+                  <div>
+                    <h3 className="text-base font-semibold text-white">
+                      Belajar Interaktif
+                    </h3>
+                    <p className="mt-1 text-sm leading-6 text-slate-400">
+                      Dapatkan pengalaman belajar yang seru dengan kuis, game,
+                      dan materi interaktif.
+                    </p>
+                  </div>
+                </div>
               </div>
+            </div>
 
-              <p className="text-sm text-slate-500">Video panduan EduQuest</p>
+            {/* BAGIAN KANAN - ILUSTRASI */}
+            <div className="relative flex items-center justify-center">
+              {/* GLOW BACKGROUND */}
+              <div className="absolute h-72 w-72 rounded-full bg-[#1D4ED8]/10 blur-[100px]" />
             </div>
           </div>
         </div>
